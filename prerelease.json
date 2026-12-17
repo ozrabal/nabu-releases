@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0-beta.1",
+  "notes": "The first public beta of Nabu for macOS, for testing. Betas may change before 0.1.0; keep your\nrecovery code.\n\n### Added\n\n- Templates with text, number and date variables and auto-increment numbers.\n- Documents generated from a template, and PDF export (PDF/A-2b).\n- Everything stored on your Mac, encrypted, behind your password, with a recovery code. Nabu\n  locks after 30 minutes without use.\n- \"Check for Updates…\" in the Nabu menu: checks for a newer version, only when you choose it, and\n  installs it with a restart. Nabu never checks on its own.",
+  "pub_date": "2026-12-17T12:46:29Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcTd5SVczTGxXNElKdGJBRGhyRE80WTJRRW1nTGwyWGIyYk1MVEpIV1BjaXQvWFBqcHczTTRxR0VDZ1JlekJld1c1UU1nY1B2YnNJVm5WOXQwb0RsR2FpNys4Uk8xM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMTEwCWZpbGU6TmFidS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS4xClh5NFlWc29lSHlJbUV1ZU5CNXM3WHJWYWYyaGo4eExPd2o5QnJXam5SUnU4MmVGbDJaVGY4TDFCZ0NUUmNyWnFLR0t6MEl6aG1tWWE3RHQ3UytaR0FBPT0K",
+      "url": "https://github.com/ozrabal/nabu-releases/releases/download/v0.1.0-beta.1/Nabu_0.1.0-beta.1_macos-universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcTd5SVczTGxXNElKdGJBRGhyRE80WTJRRW1nTGwyWGIyYk1MVEpIV1BjaXQvWFBqcHczTTRxR0VDZ1JlekJld1c1UU1nY1B2YnNJVm5WOXQwb0RsR2FpNys4Uk8xM3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMTEwCWZpbGU6TmFidS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAtYmV0YS4xClh5NFlWc29lSHlJbUV1ZU5CNXM3WHJWYWYyaGo4eExPd2o5QnJXam5SUnU4MmVGbDJaVGY4TDFCZ0NUUmNyWnFLR0t6MEl6aG1tWWE3RHQ3UytaR0FBPT0K",
+      "url": "https://github.com/ozrabal/nabu-releases/releases/download/v0.1.0-beta.1/Nabu_0.1.0-beta.1_macos-universal.app.tar.gz"
+    }
+  }
+}
